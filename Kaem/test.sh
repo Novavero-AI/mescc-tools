@@ -38,6 +38,7 @@ LANG=C ../bin/kaem -f "test/test18/kaem.test" >| "test/results/test18-output"
 LANG=C ../bin/kaem --non-strict -f "test/test19/kaem.test" >| "test/results/test19-output"
 LANG=C ../bin/kaem -f "test/test20/kaem.test" >| "test/results/test20-output"
 LANG=C ../bin/kaem -f "test/test21/kaem.test" >| "test/results/test21-output"
+LANG=C ../bin/kaem -f "test/test22/kaem.test" >| "test/results/test22-output"
 . ../sha256.sh
 sha256_check test/test.answers
 echo "kaem tests complete"
